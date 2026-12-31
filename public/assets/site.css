@@ -233,3 +233,10 @@
 .testimonial-stars{font-size:1.35rem;letter-spacing:.18em;color:#d28c16;margin-bottom:20px}
 .testimonial-source-link{text-align:center;margin:24px 0 0}
 .testimonial-slide blockquote{overflow-wrap:anywhere}
+
+/* Review hero badge */
+.reviews-photo-hero>.hero-photo{object-position:center 56%}
+.review-badge{display:inline-flex;flex-direction:column;gap:4px;align-items:flex-start;margin-top:22px;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(8px);box-shadow:0 14px 32px rgba(5,35,43,.15)}
+.review-badge strong{font-size:1.25rem;letter-spacing:.12em;color:#ffd66b;line-height:1}
+.review-badge span{font-size:.86rem;font-weight:700;color:#eef8f5}
+@media(max-width:820px){.review-badge{margin-top:18px}}

@@ -1,14 +1,22 @@
 {
- "tenantSlug":"desert-coolers-specialist",
- "siteUrl":"https://www.desertcoolerspecialist.com",
- "brand":"Desert Cooler Specialist, Inc.",
- "shortBrand":"Desert Cooler Specialist",
- "phone":"760-832-8300",
- "email":"info@desertcoolerspecialist.com",
- "hours":"Monday–Friday, 8:00 a.m.–4:00 p.m.",
- "primaryMarket":"Palm Desert, California",
- "description":"Evaporative cooling specialists and HVAC service inquiries throughout Palm Desert and the Coachella Valley.",
- "social":[],
- "media":{"logo":"/assets/images/original-logo.png","heroPoster":"/assets/images/desert-hero.svg","heroVideo":"/assets/videos/home-hero.mp4","ambientVideo":"/assets/videos/service-ambient.mp4","featuredVideo":"/assets/videos/company-story.mp4","featuredPoster":"/assets/images/story-poster.svg","ogImage":"/assets/images/og-cover.svg"},
- "status":"published"
+  "tenantSlug": "desert-coolers-specialist",
+  "siteUrl": "https://www.desertcoolerspecialist.com",
+  "brand": "Desert Cooler Specialist, Inc.",
+  "shortBrand": "Desert Cooler Specialist",
+  "phone": "760-832-8300",
+  "email": "info@desertcoolerspecialist.com",
+  "hours": "Monday\u2013Friday, 8:00 a.m.\u20134:00 p.m.",
+  "primaryMarket": "Palm Desert, California",
+  "description": "Evaporative cooling specialists and HVAC service inquiries throughout Palm Desert and the Coachella Valley.",
+  "social": [],
+  "media": {
+    "logo": "/assets/images/original-logo.png",
+    "heroPoster": "/assets/images/desert-hero.svg",
+    "heroVideo": "/assets/videos/home-hero.mp4",
+    "ambientVideo": "/assets/videos/service-ambient.mp4",
+    "featuredVideo": "/assets/videos/company-story.mp4",
+    "featuredPoster": "/assets/images/story-poster.svg",
+    "ogImage": "/assets/images/og-desert-cooler.jpg"
+  },
+  "status": "published"
 }
