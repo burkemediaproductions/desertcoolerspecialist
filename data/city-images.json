@@ -1,0 +1,68 @@
+{
+  "palm-desert": {
+    "alt": "Palm Desert stone monument sign with palm trees and desert landscaping",
+    "description": "Palm Desert neighborhood and landscape with iconic city stone marker",
+    "card": "/assets/images/cities/palm-desert-card.webp",
+    "hero": "/assets/images/cities/palm-desert-hero.webp"
+  },
+  "palm-springs": {
+    "alt": "Palm Canyon Drive intersection lined with tall palm trees in Palm Springs",
+    "description": "Palm Springs streetscape on Palm Canyon Drive under sunny desert skies",
+    "card": "/assets/images/cities/palm-springs-card.webp",
+    "hero": "/assets/images/cities/palm-springs-hero.webp"
+  },
+  "rancho-mirage": {
+    "alt": "Rancho Super Car Wash roadside landmark against blue desert sky",
+    "description": "Rancho Mirage roadside landmark and desert blue sky",
+    "card": "/assets/images/cities/rancho-mirage-card.webp",
+    "hero": "/assets/images/cities/rancho-mirage-hero.webp"
+  },
+  "cathedral-city": {
+    "alt": "Cathedral City Civic Center and City Hall plaza with palm trees",
+    "description": "Cathedral City Civic Center architecture and palm-lined public plaza",
+    "card": "/assets/images/cities/cathedral-city-card.webp",
+    "hero": "/assets/images/cities/cathedral-city-hero.webp"
+  },
+  "la-quinta": {
+    "alt": "La Quinta Spanish-style village buildings backed by the Santa Rosa Mountains",
+    "description": "La Quinta village architecture and dramatic mountain backdrop",
+    "card": "/assets/images/cities/la-quinta-card.webp",
+    "hero": "/assets/images/cities/la-quinta-hero.webp"
+  },
+  "indian-wells": {
+    "alt": "Indian Wells golf course, lake and mountains in warm afternoon light",
+    "description": "Indian Wells golf landscape and surrounding desert mountains",
+    "card": "/assets/images/cities/indian-wells-card.webp",
+    "hero": "/assets/images/cities/indian-wells-hero.webp"
+  },
+  "indio": {
+    "alt": "Colorful INDIO letters at an outdoor palm-lined plaza",
+    "description": "Indio city sign and palm-lined community gathering space",
+    "card": "/assets/images/cities/indio-card.webp",
+    "hero": "/assets/images/cities/indio-hero.webp"
+  },
+  "coachella": {
+    "alt": "Coachella neighborhood rooftops, civic architecture and valley mountains",
+    "description": "Coachella residential streetscape and local architecture",
+    "card": "/assets/images/cities/coachella-card.webp",
+    "hero": "/assets/images/cities/coachella-hero.webp"
+  },
+  "desert-hot-springs": {
+    "alt": "Desert Hot Springs water tower before snow-dusted mountains",
+    "description": "Desert Hot Springs water tower framed by the San Bernardino Mountains",
+    "card": "/assets/images/cities/desert-hot-springs-card.webp",
+    "hero": "/assets/images/cities/desert-hot-springs-hero.webp"
+  },
+  "thousand-palms": {
+    "alt": "Native fan palms reflected in an oasis pond",
+    "description": "Thousand Palms oasis landscape with native palms and water",
+    "card": "/assets/images/cities/thousand-palms-card.webp",
+    "hero": "/assets/images/cities/thousand-palms-hero.webp"
+  },
+  "bermuda-dunes": {
+    "alt": "Bermuda Dunes golf course and pond beneath the desert mountains",
+    "description": "Bermuda Dunes green golf landscape and mountain views",
+    "card": "/assets/images/cities/bermuda-dunes-card.webp",
+    "hero": "/assets/images/cities/bermuda-dunes-hero.webp"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "services": [
+    {
+      "slug": "evaporative-cooler-repair",
+      "name": "Evaporative Cooler Repair",
+      "eyebrow": "SWAMP COOLER EXPERTISE",
+      "description": "Diagnose airflow, water distribution, pumps, pads, motors, belts and performance concerns with experienced hands.",
+      "detail": "When your swamp cooler struggles to keep pace with the desert heat, thoughtful troubleshooting matters. Our team evaluates system performance and explains practical repair options before work begins.",
+      "image": "/assets/images/service-repair.svg",
+      "alt": "Illustration of evaporative cooling service equipment",
+      "category": "Evaporative cooling",
+      "createdAt": "2026-11-01",
+      "publishedAt": "2026-11-10",
+      "status": "published"
+    },
+    {
+      "slug": "evaporative-cooler-installation",
+      "name": "Cooler Installation & Replacement",
+      "eyebrow": "BUILT FOR THE DESERT",
+      "description": "Plan the right evaporative cooling system for your property, with thoughtful sizing, placement and installation.",
+      "detail": "New system or replacement? We help compare equipment, layout, airflow needs and long-term maintenance considerations for the way you use your space.",
+      "image": "/assets/images/service-install.svg",
+      "alt": "Illustration of a residential evaporative cooling unit",
+      "category": "Evaporative cooling",
+      "createdAt": "2026-11-01",
+      "publishedAt": "2026-11-10",
+      "status": "published"
+    },
+    {
+      "slug": "cooler-maintenance",
+      "name": "Maintenance & Seasonal Service",
+      "eyebrow": "CARE THAT LASTS",
+      "description": "Spring start-ups, winter shutdowns and regular inspections to help keep your system running reliably.",
+      "detail": "Regular attention to pads, pumps, water lines and moving parts helps catch wear before it becomes an interruption. Ask about seasonal service appropriate for your unit.",
+      "image": "/assets/images/service-maintenance.svg",
+      "alt": "Illustration of technician tools and service checklist",
+      "category": "Evaporative cooling",
+      "createdAt": "2026-11-01",
+      "publishedAt": "2026-11-10",
+      "status": "published"
+    },
+    {
+      "slug": "hvac-services",
+      "name": "HVAC & Air Conditioning",
+      "eyebrow": "MORE WAYS TO STAY COMFORTABLE",
+      "description": "Explore air conditioning and HVAC service options for home and business comfort across the valley.",
+      "detail": "Every property has different cooling demands. Connect with our team about your heating and air conditioning needs, system questions and available service options. Specific HVAC capabilities and credentials should be confirmed prior to launch.",
+      "image": "/assets/images/service-hvac.svg",
+      "alt": "Illustration of outdoor air conditioning condenser",
+      "category": "HVAC",
+      "createdAt": "2026-11-01",
+      "publishedAt": "2026-11-10",
+      "status": "published"
+    },
+    {
+      "slug": "commercial-cooling",
+      "name": "Commercial Cooling",
+      "eyebrow": "COMFORT AT WORK",
+      "description": "Cooling conversations for shops, workspaces, facilities and other commercial properties.",
+      "detail": "We take time to understand operating hours, building conditions, equipment access and the demands of your business before outlining options for commercial cooling.",
+      "image": "/assets/images/service-commercial.svg",
+      "alt": "Illustration of a commercial cooling facility",
+      "category": "Commercial",
+      "createdAt": "2026-11-01",
+      "publishedAt": "2026-11-10",
+      "status": "published"
+    }
+  ],
+  "locations": [
+    "Palm Desert",
+    "Palm Springs",
+    "Rancho Mirage",
+    "Cathedral City",
+    "La Quinta",
+    "Indian Wells",
+    "Indio",
+    "Coachella",
+    "Desert Hot Springs",
+    "Thousand Palms",
+    "Bermuda Dunes"
+  ],
+  "faqs": [
+    {
+      "slug": "what-is-evaporative-cooling",
+      "question": "What is evaporative cooling?",
+      "answer": "An evaporative cooler draws outdoor air through water-saturated media, using evaporation to cool the air before circulating it through a space. It can be especially effective in dry weather."
+    },
+    {
+      "slug": "evaporative-vs-ac",
+      "question": "Is a swamp cooler the same as air conditioning?",
+      "answer": "No. Evaporative cooling uses water and moving air, while conventional air conditioning uses a refrigerant-based process. Each system has advantages depending on temperature, humidity, building design and comfort goals."
+    },
+    {
+      "slug": "how-often-service",
+      "question": "How often should my cooler be serviced?",
+      "answer": "Many evaporative coolers benefit from a spring start-up and fall shutdown, plus periodic checks during operation. Your equipment and water conditions may call for a different schedule."
+    },
+    {
+      "slug": "service-area",
+      "question": "Which communities do you serve?",
+      "answer": "We serve Palm Desert and communities across the Coachella Valley, including Palm Springs, Rancho Mirage, Cathedral City, La Quinta, Indio and surrounding cities."
+    },
+    {
+      "slug": "hvac-options",
+      "question": "Can I ask about HVAC or air conditioning?",
+      "answer": "Yes. Tell us what type of system you have and what you need. Our team can discuss available options and next steps for your property."
+    }
+  ],
+  "testimonials": [
+    {
+      "slug": "judy-cook",
+      "quote": "Accommodating appointment time, arrived promptly, had all the parts needed to refurbish my neglected evaporative cooler. Having a cool summmer now -- thanks!",
+      "attribution": "Judy Cook",
+      "source": "Google Maps review supplied by client",
+      "rating": 5,
+      "reviewedRelativeAtCapture": "Edited 2 months ago",
+      "url": "https://maps.google.com/maps?cid=17051279558474643766"
+    },
+    {
+      "slug": "byron-postma",
+      "quote": "There's a reason Desert Cooler Specialists have such a high rating. They do a very thorough job for a fair price. Very highly recommended.",
+      "attribution": "Byron Postma",
+      "source": "Google Maps review supplied by client",
+      "rating": 5,
+      "reviewedRelativeAtCapture": "a year ago",
+      "url": "https://maps.google.com/maps?cid=17051279558474643766"
+    },
+    {
+      "slug": "judy-shumsky",
+      "quote": "Always an excellent experience dealing with all from Desert Cooler Specialist! I give them an A+ rating!",
+      "attribution": "Judy Shumsky",
+      "source": "Google Maps review supplied by client",
+      "rating": 5,
+      "reviewedRelativeAtCapture": "Edited a year ago",
+      "url": "https://maps.google.com/maps?cid=17051279558474643766"
+    },
+    {
+      "slug": "tex-august",
+      "quote": "Great service every time. Cooler always works like new",
+      "attribution": "Tex August",
+      "source": "Google Maps review supplied by client",
+      "rating": 5,
+      "reviewedRelativeAtCapture": "Edited a year ago",
+      "url": "https://maps.google.com/maps?cid=17051279558474643766"
+    },
+    {
+      "slug": "dave-sills",
+      "quote": "My cooler works better than it has for years. Great service at a very reasonable price.",
+      "attribution": "Dave Sills",
+      "source": "Google Maps review supplied by client",
+      "rating": 5,
+      "reviewedRelativeAtCapture": "Edited a year ago",
+      "url": "https://maps.google.com/maps?cid=17051279558474643766"
+    },
+    {
+      "slug": "terry-moran",
+      "quote": "I recieved a day earlier schedulled appointment. The team was prompt, efficient and professional and solved my evapratrive cooler problem in record time. I highly recommend anyone that has any kind of Hvac issue or evaprative cooler issues, this is the company and team. Thanks again",
+      "attribution": "Terry Moran",
+      "source": "Google Maps review supplied by client",
+      "rating": 5,
+      "reviewedRelativeAtCapture": "Edited a year ago",
+      "url": "https://maps.google.com/maps?cid=17051279558474643766"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "evaporative-cooling-vs-air-conditioning",
+      "title": "Evaporative Cooling vs. Air Conditioning: What Changes in the Desert?",
+      "summary": "A practical introduction to two different ways of cooling and the conditions that shape your choice.",
+      "date": "2026-11-10",
+      "createdAt": "2026-11-01",
+      "publishedAt": "2026-11-10",
+      "status": "published",
+      "body": [
+        "Evaporative coolers and conventional air conditioners solve the same problem in different ways. A cooler uses evaporation and a steady supply of fresh air; an air conditioner transfers heat using a closed refrigeration cycle.",
+        "The Coachella Valley's dry climate can be favorable for evaporative cooling, but performance changes with humidity and the requirements of the building. A properly designed system should account for both comfort expectations and ventilation.",
+        "Before choosing equipment, discuss your property, existing ductwork, insulation, operating pattern and maintenance needs with a qualified professional."
+      ],
+      "image": "/assets/images/articles/evaporative-cooling-vs-air-conditioning-feature.webp",
+      "cardImage": "/assets/images/articles/evaporative-cooling-vs-air-conditioning-card.webp",
+      "imageAlt": "Evaporative cooler media and air-conditioning equipment photographed during Desert Cooler Specialist service visits."
+    },
+    {
+      "slug": "seasonal-cooler-maintenance-guide",
+      "title": "A Seasonal Maintenance Checklist for Desert Coolers",
+      "summary": "From pads and pumps to water lines, small checks can help prevent big interruptions.",
+      "date": "2026-11-09",
+      "createdAt": "2026-11-01",
+      "publishedAt": "2026-11-09",
+      "status": "published",
+      "body": [
+        "An evaporative cooler works hard through the hot months. Inspection before the season starts can catch worn pads, distribution issues, belt wear and mineral buildup.",
+        "At the end of the season, a proper shutdown can help protect components while the equipment sits unused. Follow manufacturer instructions and have electrical or mechanical repairs completed by qualified personnel.",
+        "A maintenance visit is also a good time to discuss noise, unusual odors, diminished airflow or any change in comfort."
+      ],
+      "image": "/assets/images/articles/seasonal-cooler-maintenance-guide-feature.webp",
+      "cardImage": "/assets/images/articles/seasonal-cooler-maintenance-guide-card.webp",
+      "imageAlt": "Cooling pad cleaning and maintenance on an evaporative cooler."
+    },
+    {
+      "slug": "which-cooling-option-fits-your-home",
+      "title": "Finding the Right Cooling Approach for Your Home",
+      "summary": "Start with the building, the people and the climate—not just the equipment label.",
+      "date": "2026-11-08",
+      "createdAt": "2026-11-01",
+      "publishedAt": "2026-11-08",
+      "status": "published",
+      "body": [
+        "Cooling decisions are personal. The number of rooms, existing ventilation, expected indoor temperature and the way a family uses the home all play a role.",
+        "Ask how each proposed system handles particularly hot days, humid weather, energy use and regular upkeep. Look for clear answers rather than one-size-fits-all promises.",
+        "Desert Cooler Specialist can help begin the conversation with a review of your goals and the systems available for your property."
+      ],
+      "image": "/assets/images/articles/which-cooling-option-fits-your-home-feature.webp",
+      "cardImage": "/assets/images/articles/which-cooling-option-fits-your-home-card.webp",
+      "imageAlt": "A technician servicing the cooling media of an evaporative cooler."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "desert-cooler-specialist-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"build":"node src/build.mjs","dev":"node src/build.mjs && node src/serve.mjs","preview":"node src/serve.mjs"},
+  "engines":{"node":">=20"}
+}

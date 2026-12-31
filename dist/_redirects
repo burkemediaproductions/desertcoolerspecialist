@@ -1,0 +1,8 @@
+# Legacy WordPress URL preservation; review crawl + Search Console before final launch
+/installation/ /services/evaporative-cooler-installation/ 301
+/maintenance/ /services/cooler-maintenance/ 301
+/repairs/ /services/evaporative-cooler-repair/ 301
+/faqs/ /faq/ 301
+/employment-opportunities/ /employment/ 301
+/stories/ /reviews/ 301
+/contact-us/ /contact/ 301

@@ -1,0 +1,32 @@
+{
+  "evaporative-cooler-repair": {
+    "video": "/assets/videos/repair-hero.mp4",
+    "poster": "/assets/images/services/repair-hero-poster.webp",
+    "photo": "/assets/images/services/repair-service-photo.webp",
+    "alt": "Technician servicing an outdoor air-conditioning unit during a Desert Cooler Specialist visit."
+  },
+  "evaporative-cooler-installation": {
+    "video": "/assets/videos/installation-hero.mp4",
+    "poster": "/assets/images/services/installation-hero-poster.webp",
+    "photo": "/assets/images/services/installation-service-photo.webp",
+    "alt": "Technician handling evaporative-cooler media during equipment servicing."
+  },
+  "cooler-maintenance": {
+    "video": "/assets/videos/maintenance-hero.mp4",
+    "poster": "/assets/images/services/maintenance-hero-poster.webp",
+    "photo": "/assets/images/services/maintenance-service-photo.webp",
+    "alt": "Technician rinsing an evaporative cooler pad during routine maintenance."
+  },
+  "hvac-services": {
+    "video": "/assets/videos/hvac-hero.mp4",
+    "poster": "/assets/images/services/hvac-hero-poster.webp",
+    "photo": "/assets/images/services/hvac-service-photo.webp",
+    "alt": "Technician inspecting electrical connections on an outdoor HVAC condenser."
+  },
+  "commercial-cooling": {
+    "video": "/assets/videos/commercial-hero.mp4",
+    "poster": "/assets/images/services/commercial-hero-poster.webp",
+    "photo": "/assets/images/services/commercial-service-photo.webp",
+    "alt": "Two technicians inspecting a commercial rooftop evaporative cooling unit."
+  }
+}
